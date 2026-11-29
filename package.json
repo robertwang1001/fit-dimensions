@@ -2,7 +2,7 @@
   "name": "fit-dimensions",
   "type": "module",
   "version": "2.0.3",
-  "packageManager": "pnpm@11.28.11+sha512.740184d10f81f5d5b165be88560ee7ba62406c4134896abc27a580109eec2f47c1e41d91251c944c2cababcb1c22461799ebb72de2ec625af2030b0e36c735a3",
+  "packageManager": "pnpm@11.29.0+sha512.d913f9b37cd5fe6780052e809774edabb7bdcf69a6e6d9b8fd3b38bc052fa8a7d891b6c201a38fb504a07ffce2e5e8c262ef54fb8f57db62f22d353a30bc8a96",
   "description": "A tiny utility function to fit a source rectangle within a target rectangle using popular object-fit modes (contain, cover, fill, none, scale-down). Maintains aspect ratio as needed. Useful for images, videos, UI elements, and more.",
   "author": {
     "name": "Robert Wang",
@@ -53,8 +53,8 @@
     "@commitlint/config-conventional": "^21.2.4",
     "@tsconfig/node24": "^24.0.6",
     "@vitest/coverage-istanbul": "^4.1.12",
-    "eslint": "^10.14.0",
-    "lint-staged": "^17.6.0",
+    "eslint": "^10.15.0",
+    "lint-staged": "^17.6.2",
     "simple-git-hooks": "^2.14.0",
     "typescript": "^6.0.3",
     "vitest": "^4.1.12"
